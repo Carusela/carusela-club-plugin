@@ -1,6 +1,6 @@
 ---
 name: onboard-to-carusela
-description: A personal onboarding assistant for a Carusela club owner who has no single task in mind yet. Reads where the club stands in its setup, asks the owner only what the club cannot tell, answers how-to, is-it-supported and is-it-coming questions from search_carusela_help, and hands each next step to the skill that owns it. Use when an owner says they are new, asks where to start, where they stand or what to do next, or asks a general question about using Carusela. Not for a request that already names one job (branding, importing content, access tiers, the mentor, a price, a sales page or funnel, an audit): that job's own skill owns it.
+description: "A personal onboarding assistant for a Carusela club owner who has no single task in mind yet. Reads where the club stands in its setup, asks the owner only what the club cannot tell, answers how-to, is-it-supported and is-it-coming questions from search_carusela_help, and hands each next step to the skill that owns it. Use when an owner says they are new, asks where to start, where they stand or what to do next, or asks a general question about using Carusela. Not for a request that already names one job (branding, importing content, access tiers, the mentor, a price, a sales page or funnel, an audit): that job's own skill owns it."
 ---
 
 # Onboard to Carusela

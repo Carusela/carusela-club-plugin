@@ -105,7 +105,7 @@ Per lesson, the fields worth filling: `title`, `description`, `chapter`, `video_
 
 ## `resource_links` is not JSON
 
-Newline-separated `Label|https://url` entries. Not an array, not JSON.
+Newline-separated `Label|https://example.com/page` entries. Not an array, not JSON.
 
 ```
 מדריך ההתקנה|https://example.com/guides/install.html
