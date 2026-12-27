@@ -1,0 +1,28 @@
+{
+  "name": "carusela-club",
+  "owner": {
+    "name": "Carusela",
+    "url": "https://carusela.com"
+  },
+  "metadata": {
+    "description": "Run a Carusela club from Claude: the Carusela MCP server and eleven skills for courses, design, access, sales pages, email, migration and the AI mentor.",
+    "version": "2.0.0"
+  },
+  "plugins": [
+    {
+      "name": "carusela-club",
+      "source": "./plugins/carusela-club",
+      "description": "Run a Carusela club from Claude: the Carusela MCP server and eleven skills for courses, design, access, sales pages, email, migration and the AI mentor.",
+      "version": "2.0.0",
+      "category": "productivity",
+      "tags": [
+        "carusela",
+        "club",
+        "mcp",
+        "courses",
+        "hebrew",
+        "membership"
+      ]
+    }
+  ]
+}

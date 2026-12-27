@@ -1,2 +1,117 @@
-# carusela-club-plugin
-Run your Carusela club from Claude: MCP server and eleven skills for courses, design, access, sales pages, email, migration and the AI mentor.
+[![Carusela for Claude: Your club. One conversation.](assets/brand/social-preview.png)](https://carusela.com)
+
+# הפלאגין של קרוסלה ל-Claude
+
+מנהלים את הקהילה בקרוסלה בשיחה עם Claude: בונים קורסים, מעצבים את הקהילה, מגדירים מי רואה מה,
+מקימים דפי מכירה, כותבים מיילים ומעבירים רשימות ותכנים מרב מסר ומ-Schooler.
+
+[English](#english)
+
+## התקנה ב-Claude Code
+
+כותבים בתוך Claude Code, שורה אחרי שורה:
+
+```
+/plugin marketplace add Carusela/carusela-club-plugin
+```
+
+```
+/plugin install carusela-club@carusela-club
+```
+
+בפעולה הראשונה נפתח דפדפן. מתחברים עם חשבון קרוסלה שהקהילה שייכת לו, או שיש לו בה תפקיד צוות.
+
+### להפעיל עדכונים אוטומטיים
+
+ב-Claude Code העדכון האוטומטי כבוי כברירת מחדל בפלאגינים שמותקנים כך. כדי לקבל כל שיפור חדש:
+
+1. כותבים `/plugin`.
+2. עוברים ללשונית **Marketplaces** ובוחרים `carusela-club`.
+3. מפעילים את העדכון האוטומטי (auto-update).
+
+לעדכון ידני:
+
+```
+/plugin marketplace update carusela-club
+```
+
+## התקנה ב-claude.ai ובאפליקציה
+
+1. פותחים את [עמוד הפלאגינים](https://claude.ai/customize/plugins).
+2. בוחרים **Add** ואז **Add marketplace**, ומדביקים `Carusela/carusela-club-plugin`.
+3. בוחרים את הפלאגין ולוחצים **Add**.
+4. מפעילים **Sync automatically** כדי לקבל עדכונים.
+
+בצ'אט וב-Cowork הפלאגין מביא את ההנחיות בלבד. את החיבור לקהילה מוסיפים בנפרד, לפי
+[מדריך החיבור](https://carusela.com/docs/mcp).
+
+## היה לך כבר הפלאגין הקודם?
+
+הפלאגין הקודם נקרא `carusela`. מסירים אותו לפני ההתקנה, כדי ש-Claude לא יטען כל הנחיה פעמיים.
+ב-Claude Code כותבים `/plugin`, עוברים ללשונית **Installed**, בוחרים `carusela` ומסירים. ב-claude.ai מסירים
+אותו מעמוד הפלאגינים. התוכן בקהילה לא משתנה. ייתכן שתתבקשו להתחבר שוב.
+
+## מה אפשר לבקש
+
+| מה רוצים | לדוגמה |
+|---|---|
+| להתחיל | "איפה אני עומד בקהילה ומה הצעד הבא?" |
+| תוכן | "תבנה קורס מהסילבוס הזה" |
+| עיצוב | "תשנה את צבעי הקהילה ותעלה לוגו" |
+| גישה | "מי שבמסלול החינמי יראה רק את השיעור הראשון" |
+| מכירה | "תקים דף מכירה עם אפסייל ודף תודה" |
+| מיילים | "תכתוב סדרת מיילים להשקה" |
+| מעבר לקרוסלה | "תעביר אותי מרב מסר" |
+| בדיקה | "מה בקהילה לא נראה לחברים?" |
+| המנטור | "תכוון את עוזר ה-AI שיענה מהחומר שלי" |
+
+חלק מהפעולות עולות לאוויר מיד ומורגשות אצל החברים. הפירוט המלא של מה Claude יכול לקרוא, לשנות, לשלוח
+ולמחוק, ומה קרוסלה שומרת, נמצא ב[הרשאות ומידע](plugins/carusela-club/README.md#what-your-account-can-do) (באנגלית).
+
+[פרטיות](https://carusela.com/privacy) · [תנאים](https://carusela.com/terms) · תמיכה: support@carusela.com
+
+---
+
+## English
+
+Run your [Carusela](https://carusela.com) club by talking to Claude: courses, design, access tiers,
+sales pages and funnels, email, moving from Rav Messer and Schooler, and the club's AI mentor.
+
+### Claude Code
+
+```
+/plugin marketplace add Carusela/carusela-club-plugin
+```
+
+```
+/plugin install carusela-club@carusela-club
+```
+
+Sign in through the browser with the account that owns your club or has a team role there.
+
+Automatic updates are off by default for plugins installed this way. Turn them on in `/plugin`,
+under **Marketplaces**, `carusela-club`. To update by hand, run `/plugin marketplace update carusela-club`.
+
+### claude.ai and the app
+
+Open [Plugins](https://claude.ai/customize/plugins), choose **Add**, then **Add marketplace**, and enter
+`Carusela/carusela-club-plugin`. Add the plugin and turn on **Sync automatically**. In chat and Cowork the
+plugin brings its skills only; [connect Carusela](https://carusela.com/docs/mcp) separately.
+
+### Moving from the older plugin
+
+The older plugin is called `carusela`. Remove it first, so Claude does not load every skill twice.
+Your club's content is not affected; you may be asked to sign in again.
+
+### Skills, permissions and data
+
+The [plugin README](plugins/carusela-club/README.md) lists the eleven skills and what Claude can read,
+change, send and delete in your club, and what Carusela records.
+
+### Contributing
+
+[Open an issue](https://github.com/Carusela/carusela-club-plugin/issues) with what you asked Claude to do and
+what you expected. Leave out tokens, member data and private club content. Every released change raises
+the version in `plugins/carusela-club/.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json`.
+
+MIT. See [LICENSE](LICENSE).

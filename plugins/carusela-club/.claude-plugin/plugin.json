@@ -1,0 +1,24 @@
+{
+  "name": "carusela-club",
+  "description": "Run a Carusela club from Claude: the Carusela MCP server and eleven skills for courses, design, access, sales pages, email, migration and the AI mentor.",
+  "version": "2.0.0",
+  "author": {
+    "name": "Carusela",
+    "url": "https://carusela.com"
+  },
+  "homepage": "https://carusela.com",
+  "documentationUrl": "https://carusela.com/docs/mcp",
+  "privacyPolicyUrl": "https://carusela.com/privacy",
+  "termsOfServiceUrl": "https://carusela.com/terms",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "carusela",
+    "club",
+    "mcp",
+    "courses",
+    "membership",
+    "hebrew"
+  ],
+  "license": "MIT",
+  "repository": "https://github.com/Carusela/carusela-club-plugin"
+}
