@@ -54,8 +54,8 @@ claude plugin update carusela-club@carusela-club
 
 1. פותחים את [עמוד הפלאגינים](https://claude.ai/customize/plugins).
 2. בוחרים **Add** ואז **Add marketplace**, ומדביקים `Carusela/carusela-club-plugin`.
-3. בוחרים את הפלאגין ולוחצים **Add**.
-4. מפעילים **Sync automatically** כדי לקבל עדכונים.
+3. בוחרים **Carusela club** ולוחצים **Add**.
+4. כשיוצאת גרסה חדשה, בתפריט של המאגר בוחרים **Check for updates**. אין צורך לתת גישה ל-GitHub.
 
 בצ'אט וב-Cowork הפלאגין מביא את ההנחיות בלבד. את החיבור לקהילה מוסיפים בנפרד, לפי
 [מדריך החיבור](https://carusela.com/docs/mcp).
@@ -112,7 +112,8 @@ in a terminal, and restart Claude Code.
 ### claude.ai and the app
 
 Open [Plugins](https://claude.ai/customize/plugins), choose **Add**, then **Add marketplace**, and enter
-`Carusela/carusela-club-plugin`. Add the plugin and turn on **Sync automatically**. In chat and Cowork the
+`Carusela/carusela-club-plugin`. Choose **Carusela club** and **Add**. For a new version,
+choose **Check for updates** in the marketplace's menu; no GitHub access is needed. In chat and Cowork the
 plugin brings its skills only; [connect Carusela](https://carusela.com/docs/mcp) separately.
 
 ### Skills, permissions and data
