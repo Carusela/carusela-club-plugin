@@ -123,7 +123,7 @@ change, send and delete in your club, and what Carusela records.
 ### Contributing
 
 [Open an issue](https://github.com/Carusela/carusela-club-plugin/issues) with what you asked Claude to do and
-what you expected. Leave out tokens, member data and private club content. Every released change raises
-the version in `plugins/carusela-club/.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json`.
+what you expected. Leave out tokens, member data and private club content. To change the plugin itself, see
+[CONTRIBUTING.md](CONTRIBUTING.md).
 
 MIT. See [LICENSE](LICENSE).
