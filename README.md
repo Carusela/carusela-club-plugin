@@ -29,10 +29,14 @@
 2. עוברים ללשונית **Marketplaces** ובוחרים `carusela-club`.
 3. מפעילים את העדכון האוטומטי (auto-update).
 
-לעדכון ידני:
+לעדכון ידני, מריצים בטרמינל את שתי השורות ואז פותחים את Claude Code מחדש:
 
 ```
-/plugin marketplace update carusela-club
+claude plugin marketplace update carusela-club
+```
+
+```
+claude plugin update carusela-club@carusela-club
 ```
 
 ## התקנה ב-claude.ai ובאפליקציה
@@ -90,7 +94,9 @@ sales pages and funnels, email, moving from Rav Messer and Schooler, and the clu
 Sign in through the browser with the account that owns your club or has a team role there.
 
 Automatic updates are off by default for plugins installed this way. Turn them on in `/plugin`,
-under **Marketplaces**, `carusela-club`. To update by hand, run `/plugin marketplace update carusela-club`.
+under **Marketplaces**, `carusela-club`. To update by hand, run
+`claude plugin marketplace update carusela-club` and then `claude plugin update carusela-club@carusela-club`
+in a terminal, and restart Claude Code.
 
 ### claude.ai and the app
 
