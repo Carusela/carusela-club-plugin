@@ -1,6 +1,6 @@
 ---
 name: club-orientation
-description: Read before the first write to a Carusela club: what the MCP can and cannot do, why a refusal is usually correct, how to pick the club. Use when a Carusela tool is about to be called, a tool refuses a field, or someone asks what Claude can change in their club.
+description: "Read before the first write to a Carusela club: what the MCP can and cannot do, why a refusal is usually correct, how to pick the club. Use when a Carusela tool is about to be called, a tool refuses a field, or someone asks what Claude can change in their club."
 ---
 
 # Carusela orientation
