@@ -7,6 +7,12 @@
 
 [English](#english)
 
+## היה לך כבר הפלאגין הקודם?
+
+הפלאגין הקודם נקרא `carusela`. מסירים אותו לפני ההתקנה, כדי ש-Claude לא יטען כל הנחיה פעמיים.
+ב-Claude Code כותבים `/plugin`, עוברים ללשונית **Installed**, בוחרים `carusela` ומסירים. ב-claude.ai מסירים
+אותו מעמוד הפלאגינים. התוכן בקהילה לא משתנה. ייתכן שתתבקשו להתחבר שוב.
+
 ## התקנה ב-Claude Code
 
 כותבים בתוך Claude Code, שורה אחרי שורה:
@@ -19,7 +25,12 @@
 /plugin install carusela-club@carusela-club
 ```
 
-בפעולה הראשונה נפתח דפדפן. מתחברים עם חשבון קרוסלה שהקהילה שייכת לו, או שיש לו בה תפקיד צוות.
+ואז מתחברים, פעם אחת:
+
+1. כותבים `/reload-plugins`, או פותחים את Claude Code מחדש.
+2. כותבים `/mcp`, בוחרים את `carusela` ואז **Authenticate**.
+3. בדפדפן שנפתח מתחברים עם חשבון קרוסלה שהקהילה שייכת לו, או שיש לו בה תפקיד צוות.
+4. חוזרים ל-Claude וכותבים: "תראה לי את הקהילות שלי".
 
 ### להפעיל עדכונים אוטומטיים
 
@@ -49,12 +60,6 @@ claude plugin update carusela-club@carusela-club
 בצ'אט וב-Cowork הפלאגין מביא את ההנחיות בלבד. את החיבור לקהילה מוסיפים בנפרד, לפי
 [מדריך החיבור](https://carusela.com/docs/mcp).
 
-## היה לך כבר הפלאגין הקודם?
-
-הפלאגין הקודם נקרא `carusela`. מסירים אותו לפני ההתקנה, כדי ש-Claude לא יטען כל הנחיה פעמיים.
-ב-Claude Code כותבים `/plugin`, עוברים ללשונית **Installed**, בוחרים `carusela` ומסירים. ב-claude.ai מסירים
-אותו מעמוד הפלאגינים. התוכן בקהילה לא משתנה. ייתכן שתתבקשו להתחבר שוב.
-
 ## מה אפשר לבקש
 
 | מה רוצים | לדוגמה |
@@ -81,6 +86,11 @@ claude plugin update carusela-club@carusela-club
 Run your [Carusela](https://carusela.com) club by talking to Claude: courses, design, access tiers,
 sales pages and funnels, email, moving from Rav Messer and Schooler, and the club's AI mentor.
 
+### Moving from the older plugin
+
+The older plugin is called `carusela`. Remove it first, so Claude does not load every skill twice.
+Your club's content is not affected; you may be asked to sign in again.
+
 ### Claude Code
 
 ```
@@ -91,7 +101,8 @@ sales pages and funnels, email, moving from Rav Messer and Schooler, and the clu
 /plugin install carusela-club@carusela-club
 ```
 
-Sign in through the browser with the account that owns your club or has a team role there.
+Then run `/reload-plugins` or restart Claude Code, run `/mcp`, choose `carusela` and **Authenticate**. Sign in
+through the browser with the account that owns your club or has a team role there.
 
 Automatic updates are off by default for plugins installed this way. Turn them on in `/plugin`,
 under **Marketplaces**, `carusela-club`. To update by hand, run
@@ -103,11 +114,6 @@ in a terminal, and restart Claude Code.
 Open [Plugins](https://claude.ai/customize/plugins), choose **Add**, then **Add marketplace**, and enter
 `Carusela/carusela-club-plugin`. Add the plugin and turn on **Sync automatically**. In chat and Cowork the
 plugin brings its skills only; [connect Carusela](https://carusela.com/docs/mcp) separately.
-
-### Moving from the older plugin
-
-The older plugin is called `carusela`. Remove it first, so Claude does not load every skill twice.
-Your club's content is not affected; you may be asked to sign in again.
 
 ### Skills, permissions and data
 
