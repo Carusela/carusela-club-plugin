@@ -9,7 +9,7 @@ A Carusela email that reads well looks like a letter: short lines, white space, 
 lines the eye jumps to. This skill builds that layout from Carusela's own blocks, and checks it
 on phone-width and desktop renders before the owner gets a test copy.
 
-Packaged with this skill:
+The files of this skill:
 - `references/email-copy.md`: what to write: one idea and one action per email, the hook, the
   shape of a letter email, subject and preview text, a series, and Hebrew style. Read it before
   you write any words for the owner.

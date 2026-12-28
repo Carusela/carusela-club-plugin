@@ -3,7 +3,7 @@
 ## When Rav Messer's connector is there
 
 The steps below need Rav Messer's own connector already in this conversation, beside Carusela's.
-This plugin does not add it and holds no address for it. Check your tool list: if Rav Messer's
+Carusela does not add it and holds no address for it. Check your tool list: if Rav Messer's
 tools are not there, do not walk the owner through connecting it; use the by-hand route below.
 
 - It exists only on new Rav Messer (Responder Live). Old Rav Messer has none: its mail and series

@@ -3,16 +3,18 @@
 #### A designed page
 
 When the owner wants their own design rather than blocks (a long page, their own layout, many
-images), load `write-sales-pages` with `page_type: "sales"` before writing it. Use
+images), read `write-sales-pages`, then call
+`get_sales_method` with `page_type: "sales"`, before writing it. Use
 the server renderer and its page hash when appropriate. For custom HTML, upload one document:
 
 ```
 save_sales_funnel_page  { page_id, html }  -> page_sha256
 ```
 
-Then make it the draft's only block with `edit_sales_page_draft`:
+Then make it the draft's only content block with `edit_sales_page_draft`:
 `{ id, type: "customPage", variant: "full", props: { pageSha256 } }`, where `id` is the block's
-existing id or a fresh random UUID v4. The rules, which the
+existing id or a fresh random UUID v4. If the draft has a `floatingBuy` block, keep it after the
+`customPage` block: dropping it turns off the owner's floating buy button. The rules, which the
 `customPage` entry in `get_landing_page_catalog` states as well:
 
 - One complete, self-contained, responsive HTML document, at most 256 KiB of UTF-8, with its own
