@@ -86,8 +86,8 @@ source is left out:
 - When the bump that `pair_bump_offer_id` names leaves `orderBumps`, remove `pair_bump_offer_id`;
   set it only when the owner asks.
 
-**A designed step or Thank You.** Before authoring the page, load `write-sales-pages` with
-`page_type: "upsell"`, `"downsell"` or `"thank_you"`, matching the page. A Thank You uses shared
+**A designed step or Thank You.** Before authoring the page, read `write-sales-pages`,
+then call `get_sales_method` with `page_type: "upsell"`, `"downsell"` or `"thank_you"`, matching the page. A Thank You uses shared
 design guidance and keeps Carusela's receipt and purchase-access action; it does not borrow an
 Upsell or Downsell copy framework. Render it on the server, or upload the owner-approved HTML
 with `save_sales_funnel_page` (the same `page_id`, size limit and sandbox as a designed Sales

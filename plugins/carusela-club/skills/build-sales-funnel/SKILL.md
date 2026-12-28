@@ -44,7 +44,8 @@ while the terminal is missing; nobody can pay until it is connected.
 the blocks `get_landing_page_catalog` returns (no colours, CSS, class names, raw HTML, scripts or
 iframes inside a block; the page follows the club's published brand on every render), or it is
 one designed HTML page the owner wants, uploaded whole and shown in a sandbox (see `references/designed-page.md`, "A designed
-page"). A designed page is the draft's only block. A Funnel is a list of Order bumps, an ordered
+page"). A designed page is the draft's only content block; keep the draft's `floatingBuy` block, if
+it has one, after it. A Funnel is a list of Order bumps, an ordered
 list of steps and a Thank You; the server derives the graph, the node ids and whether each step
 is an Upsell or a Downsell.
 
@@ -113,7 +114,7 @@ the Thank You) is written in Hebrew unless the owner says otherwise.
 
 When the owner chooses USD, offer English for members as an option. Keep working on the funnel
 whether they accept or decline. USD and English are independent: use the offer's currency
-(Carusela/carusela#11908) and the language the owner requested for the page.
+and the language the owner requested for the page.
 
 Read `language_experiences` in `get_config`. If it is missing or disabled and the owner asks to
 enable English, use `set_member_languages` with `enabled: true`. Add `default_language: "en"`
