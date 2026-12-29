@@ -116,8 +116,8 @@ wants, then check the kinds in the preview.
   real publication flags; pick from it.
 - An Order bump needs a primary offer that is either a one-time course offer, which takes up to
   3 bumps, or a member tier offer billed monthly or yearly, which takes 1. Any other primary
-  takes none. The bump itself is a one-time course offer that costs more than 0, is not the
-  primary offer, is not any step's offer and is not listed twice. When the primary offer allows
+  takes none. The bump itself is a one-time course offer that costs more than 0, is in the primary
+  offer's currency (a dollar course takes dollar bumps only), is not the primary offer, is not any step's offer and is not listed twice. When the primary offer allows
   instalments, the bump must allow instalments too, with a maximum at least as high. A tier offer
   never allows instalments (see the offer fields in `offers-and-commerce.md`), so this asks nothing of a tier's bump.
   `list_funnel_followup_offers` with `role: "order_bump"` returns exactly the offers that pass

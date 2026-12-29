@@ -22,6 +22,7 @@
 | `followup_offer_unavailable` on `steps` | that offer cannot be a step | pick from `list_funnel_followup_offers` |
 | `order_bump_primary_incompatible` | the primary offer is neither a one-time course offer nor a member tier offer billed monthly or yearly | remove the bumps or change the primary offer |
 | `order_bump_instalments_incompatible` | the bump allows fewer instalments than the primary offer | stage the bump offer with enough instalments, or pick another |
+| `order_bump_currency_mismatch` | the bump and the primary offer are in different currencies | pick a bump from `list_funnel_followup_offers` with `role: "order_bump"` in the primary offer's currency |
 | `order_bump_offer_unavailable` | the bump offer fails the bump rules: it is not a one-time course offer that costs more than 0, or it is the primary offer or a step's offer | pick from `list_funnel_followup_offers` with `role: "order_bump"` |
 | `duplicate_step_offer`, `step_self_target`, `step_target_unknown`, `step_target_cycle` | the step list cannot be walked | fix the ids and targets |
 | `max_steps_exceeded`, `max_bumps_exceeded` | more than 12 steps, or more than 3 bumps (more than 1 on a monthly or yearly tier primary) | trim |

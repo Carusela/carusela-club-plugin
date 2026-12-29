@@ -24,6 +24,7 @@ you want to work on.
 |---|---|
 | `club-orientation` | before the first write. The tool map, the three rings, and what the MCP does not do, with the door to use instead |
 | `onboard-to-carusela` | a new owner, or "where do I start / what next": reads the setup state, answers product questions from `search_carusela_help`, routes to the right skill |
+| `run-subscriptions` | a business on קרוסלה מנויים, which only sells subscriptions: from a new account to the first payment link, then failed payments, cancellations and refunds |
 | `migrate-from-rav-messer` | moving from legacy Rav Messer or Rav Messer V2, with optional Schooler content and access |
 | `seed-club-content` | importing or bulk-creating courses, recordings, tutorials, guides and agents |
 | `brand-a-club` | colours, logo, favicon, social card, published in the same call |
@@ -31,6 +32,7 @@ you want to work on.
 | `build-sales-funnel` | offers, coupons, a Sales page (blocks, a designed HTML page, or the club's own site) and its Funnel, live in the call the owner asks for |
 | `write-sales-pages` | drafting sales, upsell, downsell and thank-you pages with the club's offer, approved business details and Carusela page layouts |
 | `write-emails` | writing a mailing or a series step: the copy, the layout that reads on a phone, and the checks before any test copy |
+| `connect-own-app` | connecting the owner's own app or site, so it knows who paid and hears about purchases and cancellations |
 | `audit-club-content` | after an import or before a launch: what is invisible and why |
 | `tune-club-mentor` | making the club's AI assistant answer from the club's own material |
 
