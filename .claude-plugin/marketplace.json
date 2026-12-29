@@ -5,15 +5,15 @@
     "url": "https://carusela.com"
   },
   "metadata": {
-    "description": "Run a Carusela club from Claude: the Carusela MCP server and eleven skills for courses, design, access, sales pages, email, migration and the AI mentor.",
-    "version": "2.0.2"
+    "description": "Run a Carusela club from Claude: the Carusela MCP server and thirteen skills for courses, design, access, sales pages, email, migration and the AI mentor.",
+    "version": "2.1.0"
   },
   "plugins": [
     {
       "name": "carusela-club",
       "source": "./plugins/carusela-club",
-      "description": "Run a Carusela club from Claude: the Carusela MCP server and eleven skills for courses, design, access, sales pages, email, migration and the AI mentor.",
-      "version": "2.0.2",
+      "description": "Run a Carusela club from Claude: the Carusela MCP server and thirteen skills for courses, design, access, sales pages, email, migration and the AI mentor.",
+      "version": "2.1.0",
       "category": "productivity",
       "tags": [
         "carusela",

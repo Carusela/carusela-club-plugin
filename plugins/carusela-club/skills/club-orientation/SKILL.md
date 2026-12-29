@@ -97,6 +97,27 @@ get_club_overview        -> how much of each content type exists, published vs d
 
 Three read-only calls. They cost nothing and they answer most of what you were about to guess.
 
+## Arranging many courses: offer content libraries
+
+When the owner wants to organise, group or tidy up their courses ("יש לי 40 קורסים, תעזור לי לסדר אותם"),
+offer **content libraries** (ספריות) first. A library is a group of courses with its own page and its
+own item in the side menu. It changes no access, price or progress. A category only adds a filter
+inside the courses page: offer it as well when filtering is what they want, not instead.
+
+1. Read `list_content_libraries`, then `list_content` with `type: "course"` (follow every
+   `next_cursor`). Build on the libraries the club already has.
+2. Propose the libraries from the course titles: a name for each and the courses in it. A course can
+   be in more than one. Each library adds a side menu item, so a few broad ones work better than many.
+3. After the owner agrees to the grouping, create each one with `save_content_library`:
+   `kind: "courses"`, a new `id`, `expected_revision: 0`, the ordered `course_ids`, and
+   `is_published: false`.
+4. Ask before publishing. `is_published: true` with `show_in_navigation: true` puts the library in the
+   members' menu at once; `navigation_after: "courses"` places it under the courses item.
+
+Tell the owner that a member who cannot open any course in a library does not see it in the menu
+(`show_without_access: true` shows it to them locked), and that the courses stay in the main courses
+page too unless the owner asks to take them out (`hide_from_catalog: true`).
+
 ## What the MCP does not do, and the door to use instead
 
 - Charge a member, or connect or change the payment terminal (refunds are possible:

@@ -118,7 +118,7 @@ plugin brings its skills only; [connect Carusela](https://carusela.com/docs/mcp)
 
 ### Skills, permissions and data
 
-The [plugin README](plugins/carusela-club/README.md) lists the eleven skills and what Claude can read,
+The [plugin README](plugins/carusela-club/README.md) lists the thirteen skills and what Claude can read,
 change, send and delete in your club, and what Carusela records.
 
 ### Contributing
