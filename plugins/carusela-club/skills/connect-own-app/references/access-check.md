@@ -26,7 +26,10 @@ Exactly one of the two. The email is one the app's own server just verified for 
 - **Decide from `rights`**: any right is access, and `tier_id` says which plan. `plans` is for showing billing details only. A customer whose renewal failed
   can still have access, and a trial or a gift is a right with no payment behind it.
 - With no access the answer is `access: false` with nothing else filled in, and it is the same for an address nobody knows.
-- **Only a membership tier is a right.** A one-time purchase does not appear here; it arrives as an event.
+- **Rely on this check for plans, not for one-time purchases.** A one-time purchase alone answers no access, Bit included, and one made without signing in
+  sends no event. A plan sold on a payment page without an account answers no access too, and signing in does not open it.
+- **One buyer needs a single sign-in.** A membership accepted as an extra offer right after a one-time purchase answers no access until that buyer signs
+  in once on the business's Carusela address, with the email they bought with.
 - **Store `customer_id` beside the user** and ask by it from then on. It ends when the customer changes their address: the answer is then no access, so
   drop the id and ask once by the verified email.
 
@@ -74,3 +77,8 @@ links. Open the page once before linking to it: it is always open for a subscrip
 ## The way back from checkout
 
 The buyer should use the address they sign in to the app with. Say so beside the button. When they come back, ask by their verified email.
+
+**Never turn away a buyer who has just paid.** When someone comes back from checkout and the answer is no access, the payment may still be on its way.
+Show "we're confirming your payment", ask again every 10 seconds for two minutes, and keep a "check again" button. A 429 there
+is not a "no": a key asks about 30 emails a minute, so wait for `Retry-After` and keep showing the same message. If the answer is still no, ask them to
+sign in once on the business's Carusela address with the email they bought with, and then check again.

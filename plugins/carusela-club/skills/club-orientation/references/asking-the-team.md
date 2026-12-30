@@ -22,9 +22,16 @@ work and does not (`kind: "bug"`).
    answered. The title is 3 to 200 characters, the description 10 to 5000. No passwords, card
    numbers or a member's personal details. No club name or address in
    the arguments; the call already knows the club.
+   **Screenshots and files.** Offer to attach them, and say that Carusela's support team sees
+   every file: nothing with customers' private details unless the owner means to send it. For each
+   chosen file call `stage_support_file` with the `request_id` you will file under, PUT the bytes to
+   its `upload_url`, and pass the `staged_path`s in `attachments`. At most 5 files, 20 MB each and
+   50 MB together. If you cannot send a file to a URL from where you run, the owner files on
+   `/admin/support` with your title and description, and attaches a screenshot there.
 3. **File after their yes**, with a new `request_id` for each new request (reusing one for
    different content is refused as `conflict`). If the answer is uncertain,
-   retry once with the same `request_id` and identical content; that never files twice.
+   retry once with the same `request_id` and identical content; that never files twice. A file in
+   `not_attached` did not reach the team: say which.
 4. **Report** the `follow_up` it returns: the team has been notified, and the answer and status
    appear on the club's `/admin/support` page.
 

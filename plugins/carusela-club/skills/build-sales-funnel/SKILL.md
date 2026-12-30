@@ -38,7 +38,10 @@ state; act again only when the owner wants a further change.
 email. The club's
 CardCom terminal is connected by a person, by hand, at `/admin?tab=payments`. Never ask for
 terminal credentials and never send them through MCP. Everything in this skill can be drafted
-while the terminal is missing; nobody can pay until it is connected.
+while the terminal is missing; nobody can pay until it is connected. The one exception is a club whose
+answer has `grow_one_time_open: true`: it sells one-time courses in ILS through Grow with no CardCom
+terminal, and can publish them once `can_publish_one_time_course_offers` is true. Don't ask that owner
+for a terminal unless they sell a plan, dollars or a physical product.
 
 **Never mix the two page kinds, and never author topology.** A Sales page is either built from
 the blocks `get_landing_page_catalog` returns (no colours, CSS, class names, raw HTML, scripts or
@@ -147,7 +150,7 @@ Publishing a page is not the same as the page taking buyers. `get_sales_page` re
 with two parts. `publish` is what a publish needs: a valid, non-empty page document, a primary
 offer that exists, is published and fits the page, and, when the page newly puts a paid offer on
 sale, the club's support email. `activate` is what a buyer reaching it needs on top of that: the
-page published, the club's CardCom terminal connected, a Funnel with a live version (a Thank You at
+page published, the club's CardCom terminal connected (or a sale Grow takes without one), a Funnel with a live version (a Thank You at
 least), the course published and the club launched. Tell the owner which of these are still open.
 
 ## Step order

@@ -1,7 +1,7 @@
 {
   "name": "carusela-club",
   "description": "Run a Carusela club from Claude: the Carusela MCP server and thirteen skills for courses, design, access, sales pages, email, migration and the AI mentor.",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "author": {
     "name": "Carusela",
     "url": "https://carusela.com"

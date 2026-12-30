@@ -36,7 +36,7 @@ Then author it:
 get_sales_page             -> draft_document (the exact shape the edit takes back),
                               draft_revision, product, primary_offer, brand_kit,
                               authoring_context, versions, readiness
-validate_sales_page_draft  -> the first thing wrong, by path; writes nothing
+validate_sales_page_draft  -> what is wrong, by path, up to ten at once; writes nothing
 edit_sales_page_draft      { page_id, expected_draft_revision, document }
 select_sales_page_primary_offer { page_id, offer_id }
 ```

@@ -66,7 +66,7 @@ that does not end in a new line gets the name glued to its last value. When the 
 
 For the signing secret:
 
-> 1. פתחו את <admin_page>. בחלק "חיבור אפליקציה משלכם" פתחו את **אירועים לאפליקציה** מתחת לשם האפליקציה.
+> 1. פתחו את <admin_page>. בחלק "חיבור אפליקציה משלכם" פתחו את **אירועים לאפליקציה** מתחת לשם האפליקציה. אם החיבור מוצג בשלבים, זה שלב 2.
 > 2. תחת **סוד החתימה** לחצו על **החלפת הסוד**, השאירו את הבחירה הראשונה ואשרו. העתיקו את הסוד: הוא מוצג רק פעם אחת.
 > 3. בקובץ <path> הדביקו אותו מיד אחרי `CARUSELA_WEBHOOK_SECRET=`, באותה שורה ובלי רווח. שמרו את הקובץ.
 > 4. חזרו למסך, לחצו על **שמרתי את הסוד**, וכתבו לי שסיימתם. אל תדביקו את הסוד כאן.
@@ -82,7 +82,7 @@ ends the one before it at once.
 |---|---|
 | The access check answers 401 or 403 | The key is wrong, or its connection was revoked. Change nobody's access; the owner checks the variable. |
 | It answers 404 `api_not_available` | The business does not serve it yet. Treat it as an outage, not as "no access". |
-| A person who paid has no access | They signed in to the app with another address than the one they bought with, or the purchase has not been claimed yet. Look at the person with `list_members`. |
+| A person who paid has no access | They signed in to the app with another address than the one they bought with, the payment is still being confirmed, or they bought a one-time product, which gives no access here. Follow "The way back from checkout" in the reference, and look at the person with `list_members`. |
 | Test event `refused` with 401 | The app holds another signing secret, or parses the body before checking it. |
 | Test event `refused` with 404 or 405 | The address or its method is wrong. The handler takes POST. |
 | Test event `redirected` | Save the final address, often with or without www or a closing slash. |

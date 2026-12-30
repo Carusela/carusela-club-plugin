@@ -74,7 +74,7 @@ If it throws, answer 500 and the event is sent again.
 
 | `type` | When | Worth reading in `data` |
 |---|---|---|
-| `purchase_completed.v1` | A membership was bought, a trial started, or a one-time order was paid | `offer_id`, `amount_agorot`, `is_trial` |
+| `purchase_completed.v1` | A membership was bought, a trial started, or a signed-in customer paid a one-time order | `offer_id`, `amount_agorot`, `is_trial` |
 | `subscription_renewed.v1` | A renewal was charged | `amount_agorot`, `charge_id` |
 | `payment_failed.v1` | A renewal charge failed | `attempt_number`, `grace_ends_at` |
 | `cancel_scheduled.v1` | The plan will end when its paid period does | `access_ends_at` |
@@ -86,4 +86,7 @@ If it throws, answer 500 and the event is sent again.
 
 **Take access away only by `access`**, never by the event's name: after `payment_failed.v1`, `cancel_scheduled.v1` or a refund the customer may still have it.
 With `access_changed.v1` and reason `binding_ended` the id is over: clear it and ask by email at the next sign-in. Ignore types and fields the app does not know.
-On any doubt, ask the access check by `customer_id` and apply its answer.
+**Before closing access at an end date an event gave** (`ends_at`, `access_ends_at` or `grace_ends_at`), ask the access check by `customer_id` once and apply
+its answer: it holds the current right, also after a trial or a grace period. If that answer is no access, close it even when the last event said otherwise. A
+later event with a higher `revision` applies as usual.
+On any other doubt, ask it too.

@@ -42,7 +42,8 @@ Read `get_config` first, and keep that read: it is what you send back to undo.
 - When the owner asks for English, call `set_member_languages` with `enabled: true`. Explain any
   `to_prepare` item. The owner prepares an English home draft in `/admin?tab=home` under
   שפות ותוכן לחברים, since `language: "en"` is refused while the switch is off. They need English
-  home blocks or published content for English members, plus English terms and privacy. The call
+  home blocks or published content for English members, plus English terms and privacy. A
+  subscriptions business has no home page or content, so it needs only the terms and privacy. The call
   publishes the pending design draft. To change just the default, send `default_language` alone.
 - **A club with language experiences has a home page per language.** When `get_config` returns
   `language_experiences.enabled: true`, members see their language's own composition, and the
