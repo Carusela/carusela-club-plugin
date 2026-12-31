@@ -5,11 +5,14 @@
 מנהלים את הקהילה בקרוסלה בשיחה עם Claude: בונים קורסים, מעצבים את הקהילה, מגדירים מי רואה מה,
 מקימים דפי מכירה, כותבים מיילים ומעבירים רשימות ותכנים מרב מסר ומ-Schooler.
 
+**לא צריך להתקין את הפלאגין.** מחברים את קרוסלה ל-Claude פעם אחת, לפי [מדריך החיבור](https://carusela.com/docs/mcp),
+וההנחיות מגיעות עם החיבור ומתעדכנות לבד. הפלאגין נשאר למי שכבר התקין אותו, והוא מביא היום את החיבור בלבד.
+
 [English](#english)
 
 ## היה לך כבר הפלאגין הקודם?
 
-הפלאגין הקודם נקרא `carusela`. מסירים אותו לפני ההתקנה, כדי ש-Claude לא יטען כל הנחיה פעמיים.
+הפלאגין הקודם נקרא `carusela`. מסירים אותו לפני ההתקנה, כדי שלא יהיו שני חיבורים לאותה קהילה.
 ב-Claude Code כותבים `/plugin`, עוברים ללשונית **Installed**, בוחרים `carusela` ומסירים. ב-claude.ai מסירים
 אותו מעמוד הפלאגינים. התוכן בקהילה לא משתנה. ייתכן שתתבקשו להתחבר שוב.
 
@@ -57,7 +60,7 @@ claude plugin update carusela-club@carusela-club
 3. בוחרים **Carusela club** ולוחצים **Add**.
 4. כשיוצאת גרסה חדשה, בתפריט של המאגר בוחרים **Check for updates**. אין צורך לתת גישה ל-GitHub.
 
-בצ'אט וב-Cowork הפלאגין מביא את ההנחיות בלבד. את החיבור לקהילה מוסיפים בנפרד, לפי
+בצ'אט וב-Cowork מחברים את הקהילה בלי הפלאגין, לפי
 [מדריך החיבור](https://carusela.com/docs/mcp).
 
 ## מה אפשר לבקש
@@ -86,9 +89,13 @@ claude plugin update carusela-club@carusela-club
 Run your [Carusela](https://carusela.com) club by talking to Claude: courses, design, access tiers,
 sales pages and funnels, email, moving from Rav Messer and Schooler, and the club's AI mentor.
 
+**You do not need this plugin.** [Connect Carusela to Claude](https://carusela.com/docs/mcp) once. The guides come with
+the connection and stay current by themselves. The plugin stays for people who already installed it, and now
+holds the connection alone.
+
 ### Moving from the older plugin
 
-The older plugin is called `carusela`. Remove it first, so Claude does not load every skill twice.
+The older plugin is called `carusela`. Remove it first, so your club is not connected twice.
 Your club's content is not affected; you may be asked to sign in again.
 
 ### Claude Code
@@ -113,12 +120,12 @@ in a terminal, and restart Claude Code.
 
 Open [Plugins](https://claude.ai/customize/plugins), choose **Add**, then **Add marketplace**, and enter
 `Carusela/carusela-club-plugin`. Choose **Carusela club** and **Add**. For a new version,
-choose **Check for updates** in the marketplace's menu; no GitHub access is needed. In chat and Cowork the
-plugin brings its skills only; [connect Carusela](https://carusela.com/docs/mcp) separately.
+choose **Check for updates** in the marketplace's menu; no GitHub access is needed. In chat and Cowork,
+[connect Carusela](https://carusela.com/docs/mcp) without the plugin.
 
-### Skills, permissions and data
+### Permissions and data
 
-The [plugin README](plugins/carusela-club/README.md) lists the thirteen skills and what Claude can read,
+The [plugin README](plugins/carusela-club/README.md) says what Claude can read,
 change, send and delete in your club, and what Carusela records.
 
 ### Contributing

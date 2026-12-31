@@ -10,7 +10,7 @@ branding, prepare a sales page or move your mailing lists from Rav Messer.
 /plugin install carusela-club@carusela-club
 ```
 
-If you have the older `carusela` plugin, remove it first, so Claude does not load every skill twice.
+If you have the older `carusela` plugin, remove it first, so your club is not connected twice.
 The [repository README](https://github.com/Carusela/carusela-club-plugin#readme) covers that, claude.ai and automatic updates.
 
 Enter both commands inside Claude Code. The plugin connects to
@@ -18,26 +18,12 @@ Enter both commands inside Claude Code. The plugin connects to
 that owns your club or has a team role there. Ask Claude to list your clubs and select the one
 you want to work on.
 
-## The skills
+## The guides
 
-| skill | when it fires |
-|---|---|
-| `club-orientation` | before the first write. The tool map, the three rings, and what the MCP does not do, with the door to use instead |
-| `onboard-to-carusela` | a new owner, or "where do I start / what next": reads the setup state, answers product questions from `search_carusela_help`, routes to the right skill |
-| `run-subscriptions` | a business on קרוסלה מנויים, which only sells subscriptions: from a new account to the first payment link, then failed payments, cancellations and refunds |
-| `migrate-from-rav-messer` | moving from legacy Rav Messer or Rav Messer V2, with optional Schooler content and access |
-| `seed-club-content` | importing or bulk-creating courses, recordings, tutorials, guides and agents |
-| `brand-a-club` | colours, logo, favicon, social card, published in the same call |
-| `gate-club-access` | deciding what each access tier reaches |
-| `build-sales-funnel` | offers, coupons, a Sales page (blocks, a designed HTML page, or the club's own site) and its Funnel, live in the call the owner asks for |
-| `write-sales-pages` | drafting sales, upsell, downsell and thank-you pages with the club's offer, approved business details and Carusela page layouts |
-| `write-emails` | writing a mailing or a series step: the copy, the layout that reads on a phone, and the checks before any test copy |
-| `connect-own-app` | connecting the owner's own app or site, so it knows who paid and hears about purchases and cancellations |
-| `audit-club-content` | after an import or before a launch: what is invisible and why |
-| `tune-club-mentor` | making the club's AI assistant answer from the club's own material |
-
-They fire from their descriptions, so in practice you say what you want and the right one loads.
-You can also name one: "use audit-club-content".
+This plugin holds the connection alone. Carusela's guides for each job (courses, design, access, sales pages, email,
+moving from another system) come from the server with that connection, so they are always the current ones. Say what
+you want and Claude reads the right one. In `/skills` they appear under the `carusela` server where your version of
+Claude Code supports skills from a server; elsewhere Claude reads them with `get_carusela_skill`.
 
 ## What your account can do
 
